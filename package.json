@@ -200,7 +200,7 @@
     "babel-runtime": "^6.26.0",
     "base64-js": "^1.5.1",
     "base64-loader": "^1.0.0",
-    "body-parser": "^1.20.0",
+    "body-parser": "^1.20.6",
     "bree": "^9.1.2",
     "buffer": "^6.0.3",
     "cabin": "^9.1.2",
